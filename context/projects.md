@@ -3,6 +3,15 @@ _Обновлено: 2026-08-31_
 
 ## Активные и Завершённые Проекты
 
+### 0. MiniLife (USSR: Untitled Sandbox Survival RPG)
+- **Репо:** github.com/mrsgemaseny/MiniLife
+- **Проект:** `projects/minilife/minilife.md`
+- **Мастер Спецификация:** `MiniLife/PROJECT_MiniLife.md`
+- **Статус:** **Level 1 — Prototype / Active M1 (World, Fog, Character)**
+- **Стек:** Godot 4.x + GDScript (static typing) + 2D Isometric + YSort + SignalBus + JSON data-driven + Delta-chunk save system (16x16).
+- **Концепция:** Kenshi meets RimWorld meets Minecraft — открытый изометрический мир выживания с процедурными событиями, добычей ресурсов, строительством базы и живым социальным симом.
+- **Лог:** `journal/YYYY-MM-DD/minilife.md`
+
 ### 1. MrDevCourses (Educational LMS & Vibe-Coding Platform)
 - **Репо:** github.com/MrSgemaSeny/MrDevCourses
 - **Проект:** `projects/mrdevcourses/mrdevcourses.md`

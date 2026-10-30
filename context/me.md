@@ -68,7 +68,7 @@ Feature-Sliced Design (FSD), React Query, Zustand, Framer Motion, dnd-kit, zod, 
 ---
 
 ## 🔗 Карта связей Второго Мозга (Knowledge Graph)
-- **Активные проекты:** [[projects/mrdevcourses/mrdevcourses|MrDevCourses]], [[projects/medev/medev|MeDev]], [[projects/mr-developer/mr-developer|Mr Developer]], [[projects/valeur/valeur|Valeur]], [[projects/jf-1c/jf-1c|JF-1C (ZhanFinance)]], [[projects/envie/envie|Envie]]
+- **Активные проекты:** [[projects/minilife/minilife|MiniLife (USSR)]], [[projects/mrdevcourses/mrdevcourses|MrDevCourses]], [[projects/medev/medev|MeDev]], [[projects/mr-developer/mr-developer|Mr Developer]], [[projects/valeur/valeur|Valeur]], [[projects/jf-1c/jf-1c|JF-1C (ZhanFinance)]], [[projects/envie/envie|Envie]]
 - **Архитектура и концепты:** [[wiki/concepts/fsd-architecture|FSD]], [[wiki/concepts/spring-security-jwt|Spring Security JWT]], [[wiki/topics/vibe-coding|Вайбкодинг]], [[knowledge/ai-deslop-tools-and-skills|Deslop & DESIGN.md]]
 - **База знаний:** [[knowledge/knowledge-index|Zettelkasten Индекс]]
 - **Цели и история:** [[mem/goals|Цели]], [[mem/history|История вех]]
