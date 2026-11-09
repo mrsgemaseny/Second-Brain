@@ -1,4 +1,4 @@
-﻿# Индекс Базы Знаний (Zettelkasten)
+# Индекс Базы Знаний (Zettelkasten)
 
 Здесь собраны архитектурные паттерны, решения и хаки, экстрагированные из всех наших проектов. Эти знания можно переиспользовать в новых проектах для экономии времени и избежания старых граблей.
 
@@ -27,6 +27,7 @@
 - [[vibe-coding-gaps-part1-network-databases-realtime]] - Вайб-кодинг vs Инженерия (Часть 1): Сетевой слой, Circuit Breaker, Idempotency, очередей DLQ, CAP, индексы БД, N+1, пулы соединений и блокировки.
 - [[vibe-coding-gaps-part2-infra-devops-security-sre]] - Вайб-кодинг vs Инженерия (Часть 2): Blue-Green/Canary деплой, Liveness/Readiness, Observability, IaC Terraform, P99 Latency, Zero-downtime миграции и Postmortems.
 - [[arch-redis-lua-rate-limiting]] - Атомарный Rate Limiting на Redis + Lua (GET + CHECK + INCR + EXPIRE), исключающий TOCTOU race conditions.
+- [[fintech-enterprise-acquiring-kaspi-vs-gray-gateways]] - Выбор официального эквайринга (Kaspi WebPay) vs серые шлюзы (ApiPay): комплаенс, безопасность и двухконтурная модель платежей в ZhanFinance.
 
 ## Фронтенд (React, FSD, UI Deslop)
 - [[frontend-production-architecture-and-resilience]] - Архитектура и отказоустойчивость фронтенда: FSD слои, React Query с префиксными ключами (Query Key Factory), Zustand store, дедупликация JWT refresh через синглтон-промис, CSP настройка для превью PDF, lazyWithRetry для защиты от 404 ChunkLoadError.
