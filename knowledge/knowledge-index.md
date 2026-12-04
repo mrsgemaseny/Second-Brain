@@ -113,3 +113,6 @@
 - [[incident-01-flyway-github-actions-desync]] - Расхождение Flyway-миграций между локальной и prod БД через GitHub Actions.
 - [[incident-02-management-port-hibernate-crash]] - `management.server.port=8081` на Fly.io → Spring создаёт 2-й контекст → Hibernate 7 дублирует event listeners → crash. Фикс: держать порт на 8080, безопасность через Spring Security.
 - [[incident-03-metaspace-near-limit-alert-and-auth-rate-limit]] - Инцидент 03: Ложное срабатывание алерта Metaspace при прогреве классов под нагрузкой и временная 429 блокировка админа из-за единого IP раннера.
+
+## Контент и Видео
+- [[video-remotion-pipeline]] - Программный монтаж на Remotion силами ИИ: 3D-трансформации ломают кадры, покадровая проверка и замена, субтитры без HuggingFace, звук, передача файлов через base64.
